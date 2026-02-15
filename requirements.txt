@@ -1,0 +1,10 @@
+tensorflow
+pandas
+numpy
+scikit-learn
+shap
+streamlit
+argon2-cffi
+pyjwt
+matplotlib
+seaborn
